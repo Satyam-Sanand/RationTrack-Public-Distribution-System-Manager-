@@ -13,7 +13,7 @@ public class DBConnection {
 	private static final String URL = System.getenv("DB_URL") != null ? System.getenv("DB_URL")
 			: "jdbc:mysql://localhost:3306/rationtrack_db?useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true";
 	private static final String USER = System.getenv("DB_USER") != null ? System.getenv("DB_USER") : "root";
-	private static final String PASSWORD = System.getenv("DB_PASS") != null ? System.getenv("DB_PASS") : "Satyam@2025";
+	private static final String PASSWORD = System.getenv("DB_PASS") != null ? System.getenv("DB_PASS") : "your_Password";
 
 	static {
 		try {
