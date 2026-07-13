@@ -58,14 +58,14 @@ This creates the `rationtrack_db` database with all tables, seed data, and a def
 ```bash
 export DB_URL=jdbc:mysql://localhost:3306/rationtrack_db?useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true
 export DB_USER=root
-export DB_PASS=yourpassword
+export DB_PASS=your_Password
 ```
 
 **Option B – Edit directly:**  
 Open `src/main/java/com/rationtrack/util/DBConnection.java` and update the constants:
 ```java
 private static final String USER     = "root";
-private static final String PASSWORD = "yourpassword";
+private static final String PASSWORD = "your_Password";
 ```
 
 ### 4. Build the project
@@ -138,14 +138,3 @@ entitlement_rules    → Per-category per-commodity quota (kg/member/month)
 - **Entitlement engine** – Auto-calculates eligible quantity based on category × family size
 - **BCrypt auth** – Passwords are never stored in plain text
 
----
-
-## 🤝 Contributing
-
-Pull requests welcome. For major changes, open an issue first.
-
----
-
-## 📄 License
-
-MIT License
